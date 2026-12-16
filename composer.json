@@ -1,0 +1,12 @@
+{
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {
+        "phpmailer/phpmailer": "^7.1",
+        "nikic/fast-route": "^1.3",
+        "vlucas/phpdotenv": "^5.7"
+    }
+}
