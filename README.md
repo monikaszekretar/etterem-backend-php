@@ -100,7 +100,7 @@ A projekt a vizsgafeladat keretein belül készült, ezért néhány, éles kör
 - **Nincs CSRF-védelem** a POST-űrlapokon.
 - **Kimeneti escapelés:** a felhasználói adatok mentéskor kerülnek escapelésre (`htmlspecialchars`), az admin nézetekben kiíráskor nem.
 - **Bemeneti ellenőrzés:** az `id` paraméter és az űrlapmezők nincsenek részletesen validálva.
-- **Külső betűtípusok:** a sablon a Google Fontsról tölti be a betűtípusokat.
+- **Helyben tárolt betűtípusok** (Poppins, Josefin Sans, Great Vibes) – a Google Fonts külső betöltése helyett, adatvédelmi okból
 
 ## Felhasznált források
 
